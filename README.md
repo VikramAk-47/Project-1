@@ -6,7 +6,7 @@ A responsive personal finance web app built with **HTML, CSS and JavaScript**, s
 
 After GitHub Pages is enabled, open:
 
-https://aaryan9569.github.io/project-1-pockettrack/
+https://vikramak-47.github.io/Project-1/
 
 The page may take a few minutes to become available after the first deployment.
 
